@@ -13,17 +13,17 @@
   <a href="docs/english.md">English</a>
 </p>
 
-你手里已有两张星星。眼前这包牌里，第三张星星能让你凑齐星座，陨石却可能让下家摧毁它。**留哪一张，传哪一张？**
+手里已有两张星星。**拿第三张凑成星座，还是扣下陨石，防止下家击碎它？**
 
-在《仰望星空》里，你每次留下一张牌，就把其余的选择交给了下家。你可以靠星云持续得分，靠登月补牌，也可以提早退出本轮，抢在对手之前买下集市里最后一张护航信标。
+在《仰望星空》里，每次轮抽只留一张牌，其余传给下家。你可以靠星云持续得分，靠登月补牌，也可以提早退出本轮，抢先买下集市里最后一张护航信标。
 
 ## 第一次开局
 
-| 大家在哪里 | 怎么开始 |
+| 游玩方式 | 怎么开始 |
 | --- | --- |
-| 各用一台设备 | 房主在[联机大厅](https://starrysky-game-2026-fhbraadygphchtfk.malaysiawest-01.azurewebsites.net/)建房，分享邀请链接或六位房间号。好友加入并点「准备」后，房主开始对局。 |
-| 围坐在一起 | 打开[同屏模式](https://starrysky-game-2026-fhbraadygphchtfk.malaysiawest-01.azurewebsites.net/?local=1)，输入玩家名。看到交接提示时，把设备递给指定玩家再查看手牌。 |
-| 没有网络 | 事先[下载完整项目](https://github.com/stedocom-ai/game/archive/refs/heads/main.zip)并解压，双击根目录的 `index.html` 即可同屏游玩。 |
+| 在线联机 | 在[联机大厅](https://starrysky-game-2026-fhbraadygphchtfk.malaysiawest-01.azurewebsites.net/)建房并分享邀请链接。好友都点「准备」后，房主开局。 |
+| 共用屏幕 | 打开[同屏模式](https://starrysky-game-2026-fhbraadygphchtfk.malaysiawest-01.azurewebsites.net/?local=1)，输入玩家名。按提示交接设备，再查看手牌。 |
+| 离线游玩 | [下载完整项目](https://github.com/stedocom-ai/game/archive/refs/heads/main.zip)并解压，双击根目录的 `index.html`。 |
 
 ## 一轮怎么玩
 

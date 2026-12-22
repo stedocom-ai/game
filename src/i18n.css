@@ -1,0 +1,50 @@
+html[lang=en] .combo-count span{font-size:0;display:block;line-height:1.3}
+html[lang=en] .combo-count span::after{font:500 clamp(9px,.75vw,12px)/1.28 "Segoe UI",sans-serif}
+html[lang=en] .combo-count.tag-Star span::after{content:"Stars"}
+html[lang=en] .combo-count.tag-Meteor span::after{content:"Wish"}
+html[lang=en] .combo-count.tag-Lunar span::after{content:"Lunar"}
+html[lang=en] .combo-count.tag-Nebula span::after{content:"Nebula"}
+html[lang=en] .combo-count.tag-Asteroid span::after{content:"Strike"}
+.language-switch.quiet{display:inline-flex;justify-content:center;align-items:center;gap:5px;color:#c9ecff;border-color:#85c9ea70;white-space:nowrap}
+.language-switch svg{flex:none}
+.language-switch.quiet:hover{background:#17415c;color:white}
+.dialog-head .language-switch{margin-inline-start:auto;padding:5px 10px;flex:none;font-size:12px}
+.dialog-head h2{min-width:0;overflow-wrap:anywhere}
+html[lang=en] :is(.brand small,.card-en,.contract-en,.menu-copy .eyebrow){display:none}
+html[lang=en] .menu-copy h1{letter-spacing:-.025em;font-family:Georgia,'Times New Roman',serif;font-weight:500}
+html[lang=en] .brand strong{font:600 clamp(17px,1.6vw,24px) Georgia,serif;letter-spacing:.005em}
+html[lang=en] .menu-copy p{line-height:1.55;max-width:44ch}
+html[lang=en] .lb-tabs button{padding-inline:5px}
+html[lang=en] .lb-intro.menu-copy::after{right:16%}
+html[lang=en] .lb-player{flex-wrap:wrap;gap:4px}
+html[lang=en] .lb-players li{gap:8px}
+html[lang=en] .lb-players b{max-width:12em}
+html[lang=en] .lb-extras button{padding-inline:10px;font-size:13px}
+html[lang=en] :is(.base-name,.card-name,.combo-name,.player-stats,.rule-table td,.contract-title,.market-name){overflow-wrap:anywhere;line-height:1.22}
+html[lang=en] .header-tools>button{font-size:12px;padding-inline:7px}
+html[lang=en] .stage-header h2{line-height:1.18;font-size:clamp(16px,1.25vw,23px)}
+html[lang=en] .rule-table{line-height:1.4}
+html[lang=en] .rule-table td{padding:8px}
+html[lang=en] .status-group{flex-wrap:wrap;row-gap:4px}
+html[lang=en] :is(.action-bar button,.lb-controls button){line-height:1.26;white-space:normal}
+body .header-tools:has(.fx-sound-toggle){grid-template-columns:none}
+@media(max-width:980px){
+ body .site-header .header-tools:has(.fx-sound-toggle){display:flex;justify-content:center;flex-wrap:wrap;gap:5px}
+ .header-tools .save-status{width:100%;text-align:center}
+ html[lang=en] .lb-intro.menu-copy p{margin-inline:auto}
+}
+@media(max-width:540px){
+ body .site-header .header-tools:has(.fx-sound-toggle){gap:4px}
+ body .site-header .header-tools>button,html[lang=en] .site-header .header-tools>button{padding-inline:6px;font-size:11px}
+ .language-switch svg{display:none}
+ html[lang=en] .lb-size button{font-size:13px;gap:4px}
+ html[lang=en] .lb-extras button{font-size:12px;gap:4px;padding-inline:7px}
+ html[lang=en] .lb-extras button svg{display:none}
+ html[lang=en] .lb-controls button{font-size:14px;padding-inline:6px}
+ html[lang=en] .lb-players b{max-width:8em}
+ html[lang=en] .lb-room-head h2{font-size:18px}
+ html[lang=en] .lb-seat-state{font-size:12px}
+ html[lang=en] .lb-tabs button{font-size:14px}
+ html[lang=en] .action-bar button{font-size:12px}
+ .dialog-head .language-switch{padding-inline:6px}
+}

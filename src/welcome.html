@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="仰望星空 Stargazing · 3–4 人联机桌游。轮抽手牌，建造星际基站，抢先完成胜利契约。">
+<meta property="og:title" content="仰望星空 · Stargazing">
+<meta property="og:description" content="3–4 人联机桌游 · Play online with 3–4 players">
+<link rel="icon" href="data:,">
+<title>仰望星空 · Stargazing</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#eff5ff;background:#071023;font-family:system-ui,"Microsoft YaHei",sans-serif;min-height:100vh;min-height:100svh;display:grid;place-items:center;text-align:center;position:relative;isolation:isolate}
+body:before{content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(#060e20aa,#0b142ecc 54%,#060d1b60 86%,#050914c7),url(assets/bg.jpg) center/cover}
+body:after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse 70% 65% at 50% 42%,#1e3e6a28,transparent 85%),radial-gradient(ellipse at 50% 72%,transparent 20%,#040b1e69 90%)}
+main{padding:clamp(28px,7vh,90px) 20px clamp(76px,13vh,140px);width:min(100%,740px)}
+svg{width:min(100%,465px);height:auto;display:block;margin:auto;color:#ffdf9e}
+h1{font-weight:640;letter-spacing:.13em;text-indent:.13em;font-size:clamp(46px,10vw,86px);line-height:1.25;margin:8px 0;color:#ffe8b9;text-shadow:0 0 35px #f9c06934}
+.title{color:#f4d7a8;font:clamp(17px,3vw,24px) Georgia,serif;letter-spacing:.32em;text-indent:.32em;margin:0 0 30px}
+.info{font-size:clamp(15px,2.4vw,18px);font-weight:550;line-height:1.75;margin:0 auto;max-width:28em;text-wrap:balance}
+.en{font-size:15px;color:#c2d1eb;max-width:385px;line-height:1.55;margin:8px auto 0}
+nav{display:flex;gap:14px;margin:34px auto 0;max-width:425px}
+a{display:flex;align-items:center;justify-content:center;text-decoration:none;min-height:52px;flex:1;border:1px solid #f1d5a18a;border-radius:13px;background:#101e36db;color:#fff0d4;font-size:16px;font-weight:600;box-shadow:0 8px 24px #02071832}
+a:first-child{background:linear-gradient(120deg,#ffe7b4,#edbc72);border-color:transparent;color:#251b12}
+a:hover,a:focus-visible{outline:2px solid #fff2cb;outline-offset:4px}
+@media(max-width:440px){nav{gap:10px}a{font-size:14px;min-height:48px}.title{margin-bottom:26px}.en{font-size:14px}}
+@media(max-width:340px){nav{flex-direction:column}}
+</style>
+</head>
+<body>
+<main>
+<svg viewBox="0 0 440 104" aria-hidden="true" fill="none">
+<defs>
+ <radialGradient id="glow"><stop stop-color="#fff2c4" stop-opacity=".77"/><stop offset=".35" stop-color="#ffbe62" stop-opacity=".23"/><stop offset="1" stop-color="#ffb348" stop-opacity="0"/></radialGradient>
+ <path id="star" d="M0 -21Q2 -3 17 0Q2 2 0 21Q-2 2 -17 0Q-2 -3 0 -21Z" fill="#ffedbe"/>
+</defs>
+<g stroke="currentColor" stroke-width=".9">
+ <ellipse cx="220" cy="54" rx="109" ry="18" transform="rotate(-10 220 54)" opacity=".55"/>
+ <path d="M10 68L63 40L91 66L140 55M300 55L350 43L377 64L430 30" opacity=".41"/>
+ <circle cx="220" cy="54" r="33" opacity=".48"/><circle cx="220" cy="54" r="42" stroke-dasharray="1 6" opacity=".65"/>
+</g>
+<circle cx="220" cy="54" r="49" fill="url(#glow)"/>
+<use href="#star" transform="translate(220 54) scale(1.23)"/>
+<use href="#star" transform="translate(63 40) scale(.4)"/><use href="#star" transform="translate(377 64) scale(.42)"/>
+<g fill="#f9d89e"><circle cx="10" cy="68" r="1.6"/><circle cx="91" cy="66" r="2"/><circle cx="140" cy="55" r="2.4"/><circle cx="300" cy="55" r="2.4"/><circle cx="350" cy="43" r="2"/><circle cx="430" cy="30" r="1.6"/><circle cx="151" cy="81" r="3.5"/></g>
+</svg>
+<h1>仰望星空</h1>
+<p class="title" lang="en">STARGAZING</p>
+<p class="info">3–4 人联机桌游<br>轮抽手牌，建造星际基站，抢先完成胜利契约。</p>
+<p class="en" lang="en">Draft cards and build starbases in a race to fulfill a Victory Contract. Play online with 3–4 players.</p>
+<nav aria-label="选择语言 · Choose language">
+ <a href="./?lang=zh" rel="nofollow">进入游戏　→</a>
+ <a href="./?lang=en" rel="nofollow" lang="en">Play in English　→</a>
+</nav>
+</main>
+</body>
+</html>

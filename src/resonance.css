@@ -1,0 +1,123 @@
+/* Studio uses its own container size so the same controls fit the in-game dialog. */
+.mixer{container-type:inline-size;--mint:#95efd7;--honey:#ffdb92;--cool:#afc6e1}
+.mixer .studio-state{font-size:13px;margin:10px 0;color:var(--cool)}
+.mixer .studio-groups{justify-content:flex-start;gap:clamp(9px,3cqw,28px)}
+.mixer .studio-track{display:grid;grid-template-columns:122px repeat(3,minmax(0,1fr)) minmax(185px,1.54fr);gap:8px;align-items:center;padding:8px 0;border-bottom:1px solid #a9c7ff13}
+.mixer .studio-track:last-child{border-bottom:none}
+.mixer .track-play,.mixer .trim-reset{background:none;border:0;box-shadow:none;color:#94b6db;display:flex;align-items:center;justify-content:flex-start;min-height:35px;padding:0;gap:9px;white-space:nowrap}
+.mixer .track-play strong{font-size:14px;letter-spacing:0}
+.mixer .play-icon{display:grid;place-items:center;flex:none;font-size:10px;width:24px;height:24px;background:#99bcec17;border:1px solid #aac6ff38;border-radius:50%;padding-left:2px}
+.mixer .track-play:hover .play-icon,.mixer .monitoring .play-icon,.mixer .sequence .monitoring{color:#0f202c;background:var(--mint);border-color:var(--mint)}
+.mixer .monitoring strong,.mixer .track-play:hover strong{color:var(--mint)}
+.mixer .take{font-size:13px;padding:6px 8px;gap:6px;min-height:37px;justify-content:flex-start}
+.mixer .take small{flex:0 0 19px;font-size:11px;line-height:19px}
+.mixer .take[aria-pressed=true] small{color:#092736}
+.mixer .take span{line-height:1.36}
+.mixer .trim-box{display:grid;align-items:center;grid-template-columns:minmax(45px,1fr) 42px 26px;gap:5px;margin-left:6px}
+.mixer .trim-box output{font-size:13px;text-align:right;color:#d8e7ff;font-variant-numeric:tabular-nums}
+.mixer .trim-reset{display:grid;place-items:center;font:20px/1 system-ui;min-height:29px;border-radius:8px}
+.mixer .trim-reset:hover{color:var(--honey);background:#ffdf9120}
+.mixer .trim-reset:disabled{opacity:.36}
+.mixer .trim-box.zero output{color:var(--honey)}
+.mixer input[type=range]{--tint:var(--mint);--rail:linear-gradient(90deg,var(--tint) var(--fill),#3a4e69 var(--fill));appearance:none;-webkit-appearance:none;min-height:30px;height:30px;width:100%;min-width:0;display:block;cursor:pointer;background:transparent;padding:0;margin:0;box-shadow:none;border:0}
+.mixer input[type=range].nova-level{--tint:var(--honey);width:125px}
+.mixer input[type=range]::-webkit-slider-runnable-track{height:5px;border-radius:8px;background:var(--rail)}
+.mixer input[type=range]::-moz-range-track{height:5px;border-radius:8px;background:var(--rail)}
+.mixer input[type=range]::-webkit-slider-thumb{appearance:none;-webkit-appearance:none;background:var(--tint);width:14px;height:14px;border-radius:50%;margin-top:-4.5px;border:2px solid #13213a;box-shadow:0 0 0 1px var(--tint)}
+.mixer input[type=range]::-moz-range-thumb{background:var(--tint);width:12px;height:12px;border-radius:50%;border:2px solid #13213a;box-shadow:0 0 0 1px var(--tint)}
+.mixer :is(input,button):focus-visible{outline:2px solid var(--honey);outline-offset:2px}
+.mixer .record-title{grid-column:2/5;color:#c8d8f3;font-size:14px;padding-left:12px}
+.mixer .sequence,.mixer .studio-foot{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:12px}
+.mixer .studio-foot{justify-content:flex-end}
+.mixer .studio-foot button{font-size:12px;min-height:32px;margin:0;color:#bbcce4}
+@container(max-width:780px){
+  .mixer .studio-track{grid-template-columns:repeat(3,minmax(0,1fr));gap:4px 8px}
+  .mixer .track-play{grid-row:1;grid-column:1}
+  .mixer .trim-box{grid-row:1;grid-column:2/4}
+  .mixer .record-title{grid-row:2;grid-column:1/-1;font-size:13px;padding-left:32px}
+  .mixer .take{font-size:13px;justify-content:center}
+  .mixer .studio-level{order:0}
+  .mixer .studio-top{gap:7px}
+}
+@container(max-width:510px){
+  .mixer .studio-modes{display:grid;width:100%;grid-template-columns:repeat(4,1fr);gap:4px}
+  .mixer .studio-modes button{padding:8px 2px;font-size:12px}
+  .mixer .studio-groups{gap:3px;justify-content:space-between}
+  .mixer .studio-groups .quiet{font-size:12px;padding:8px 0}
+  .mixer .studio-state{font-size:12px}
+  .mixer .studio-track{grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
+  .mixer .track-play{gap:4px;min-width:98px}
+  .mixer .track-play strong{font-size:12px}
+  .mixer .play-icon{width:19px;height:19px;font-size:8px}
+  .mixer .trim-box{margin-left:8px;gap:4px;grid-template-columns:minmax(44px,1fr) 35px 26px}
+  .mixer .trim-box output{font-size:12px}
+  .mixer .take{font-size:12px;padding:6px 2px;gap:3px}
+  .mixer .take small{font-size:10px;flex-basis:15px;line-height:16px}
+  .mixer input[type=range].nova-level{width:min(110px,33cqw)}
+  .mixer .studio-level{font-size:12px;gap:5px}
+  .mixer .studio-foot{justify-content:center}
+  .mixer .studio-foot button,.mixer .sequence button{padding:7px 10px}
+}
+@container(max-width:319px){
+  .mixer .trim-box{margin-left:12px}
+  .mixer .studio-groups .quiet{font-size:11px}
+  .mixer .take{font-size:11px;gap:1px}
+  .mixer .take small{flex-basis:12px}
+}
+@media(max-width:370px){
+  .nova-library .nova-tabs{gap:3px;grid-template-columns:1fr 1.18fr 1fr 1.18fr}
+  .nova-library .nova-tabs button{padding:7px 1px;font-size:11px}
+}
+/* Archive takes stay in the scene's row, with one shared level control. */
+.mixer .legacy-voices{grid-column:2/-1;grid-row:2;display:flex;gap:6px;flex-wrap:wrap}
+.mixer .legacy-voices .take{font-size:12px;padding:4px 7px;gap:6px;min-height:31px}
+.mixer .legacy-voices .take[aria-pressed=false]{background:#0b152554;color:#b4c6df}
+.mixer .legacy-voices .take small{flex:0 0 auto;padding:0 5px;font-size:11px;line-height:19px}
+.mixer .voices-file[hidden]{display:none}
+.mixer .voices-tools,.mixer .voices-options{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.mixer .voices-options{justify-content:space-between;margin:6px 0 4px}
+.mixer .voices-options .studio-state{margin:3px 0}
+.mixer .voices-tools button{font-size:12px;padding:6px 10px;color:#c0d2ed;min-height:32px}
+.mixer .voices-tools .voices-compare{color:var(--mint);border-color:#95efd765;background:#95efd714}
+.mixer .voices-status{color:var(--mint);margin-top:8px;font-size:13px}
+.mixer .voices-status:empty{display:none}
+@container(max-width:780px){
+  .mixer .legacy-voices{grid-column:1/-1;grid-row:3;gap:5px;justify-content:center}
+  .mixer .legacy-voices .take{flex:auto;min-height:33px}
+}
+@container(max-width:510px){
+  .mixer .studio-foot{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+  .mixer .voices-tools{display:grid;grid-template-columns:repeat(3,1fr);width:100%}
+  .mixer .voices-tools button{padding:6px 2px}
+  .mixer .legacy-voices .take{padding:4px;gap:4px}
+  .mixer .legacy-voices .take[aria-pressed=true]::after{display:none}
+}
+dialog.listening-room[open]{width:100vw;height:100dvh;max-width:none;max-height:none;display:flex;flex-direction:column;background:#081321;border:0;border-radius:0;padding:0;margin:0;overflow:hidden}
+.listening-room iframe{border:0;width:100%;flex:1 1 0;min-height:0}
+.room-dock{display:flex;align-items:center;justify-content:center;gap:14px;padding:9px 12px max(9px,env(safe-area-inset-bottom));border-top:1px solid #9cc3df38;background:#0d2032}
+.room-dock span{color:#c0d2ed;font-size:13px}
+.room-dock button{font-size:14px;padding:8px 19px;min-height:38px}
+.room-dock .room-apply{background:#89f0d8;color:#0f2839}
+@media(max-width:610px){.room-dock span{display:none}.room-dock{gap:8px}.room-dock button{flex:auto}}
+html:lang(en) .mixer button{white-space:normal;line-height:1.25;overflow-wrap:anywhere}
+html:lang(en) .mixer .track-play{min-width:0;text-align:left;gap:6px}
+html:lang(en) .mixer .track-play strong{font-size:13px}
+html:lang(en) .mixer .take{padding-inline:5px;min-width:0;align-self:stretch}
+html:lang(en) .mixer .take span{min-width:0}
+html:lang(en) .mixer .take small{white-space:nowrap}
+html:lang(en) .mixer .studio-groups{column-gap:clamp(4px,1.8cqw,20px);row-gap:0}
+html:lang(en) .mixer .studio-foot button{padding-inline:9px}
+@container(max-width:510px){
+ html:lang(en) .mixer .track-play{gap:3px}
+ html:lang(en) .mixer .track-play strong{font-size:11px}
+ html:lang(en) .mixer .studio-groups{justify-content:flex-start;column-gap:14px}
+ html:lang(en) .mixer .studio-modes button{font-size:11px;align-self:stretch}
+ html:lang(en) .mixer .take:not(.legacy-voices .take){flex-direction:column;justify-content:center;text-align:center;font-size:11px;padding-inline:2px}
+ html:lang(en) .mixer .take small{min-width:18px}
+ html:lang(en) .mixer .studio-foot button{padding-inline:4px}
+ html:lang(en) .mixer :is(.voices-tools,.studio-foot,.studio-modes){align-items:stretch}
+}
+@container(max-width:310px){
+ html:lang(en) .mixer .track-play{flex-direction:column;text-align:center}
+ html:lang(en) .mixer .studio-level{width:100%;justify-content:space-between}
+}
